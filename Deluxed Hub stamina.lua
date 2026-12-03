@@ -1,5 +1,3 @@
--- This file was generated at discord.gg/syncrypt
-
 local t1 = {}
 local unpack_ = unpack or table.unpack
 local t2 = {
